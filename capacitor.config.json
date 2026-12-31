@@ -1,0 +1,12 @@
+{
+  "appId": "com.liqingfeng111.lingqi",
+  "appName": "灵契·物华新章",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0b1d1a",
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

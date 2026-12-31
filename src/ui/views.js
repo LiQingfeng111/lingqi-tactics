@@ -6,6 +6,7 @@ import { effectiveStats, levelCapOf, talentPoints, xpToNext, equipSetInfo, CHAR_
 import { getSkills } from '../battle/battleEngine.js';
 import { ico, resPill, rewardHtml, matChip, clsTag, elTag, NAV_ICONS, TILE_ICONS } from './icons.js';
 import { ACHIEVEMENTS, achievementInfo } from '../data/achievements.js';
+import { mailBadge } from '../data/mail.js';
 
 const achPending = s => ACHIEVEMENTS.filter(a => { const i = achievementInfo(a, s); return i.done && !i.claimed; }).length;
 
@@ -53,13 +54,16 @@ export function charCard(c, owned) {
 }
 
 export function topbar(s) {
+  const inf = s.settings?.infiniteRes;
+  const val = k => inf ? '∞' : s.resources[k];
   return `<div class="topbar">
     <span class="brand" data-act="nav" data-screen="home">灵契·物华</span>
     <div class="res-row">
-      ${resPill('stamina', s.resources.stamina, `<span style="opacity:.7"> ${staminaTimer()}</span>`, '活力（每6分钟恢复1点）')}
-      ${resPill('coin', s.resources.coin)}
-      ${resPill('jade', s.resources.jade)}
-      ${resPill('ticket', s.resources.ticket)}
+      ${resPill('stamina', val('stamina'), `<span style="opacity:.7"> ${inf ? '无限' : staminaTimer()}</span>`, '活力（每6分钟恢复1点）')}
+      ${resPill('coin', val('coin'))}
+      ${resPill('jade', val('jade'))}
+      ${resPill('ticket', val('ticket'))}
+      <button class="icon-btn" data-act="nav" data-screen="mail" title="草莓熊的邮件">${ico('chest', { size: 15, color: '#e6cf91' })}${mailBadge(s) > 0 ? '<span class="mail-badge"></span>' : ''}</button>
       <button class="icon-btn" data-act="nav" data-screen="settings">${ico('gear', { size: 15, color: '#e6cf91' })}</button>
     </div>
   </div>`;
@@ -92,6 +96,7 @@ export function homeView(s, app) {
       <button class="btn sm" data-act="nav" data-screen="codex">图鉴 ${Object.keys(s.roster).length}/48</button>
       <button class="btn sm" data-act="nav" data-screen="formation">阵容方案</button>
       <button class="btn sm ${achPending(s) > 0 ? 'gold' : ''}" data-act="nav" data-screen="achievements">成就${achPending(s) > 0 ? ` (${achPending(s)})` : ''}</button>
+      <button class="btn sm ${mailBadge(s) > 0 ? 'gold' : ''}" data-act="nav" data-screen="mail">草莓熊的邮件${mailBadge(s) > 0 ? ` (${mailBadge(s)})` : ''}</button>
     </div>
   </div>
   <div class="home-grid">

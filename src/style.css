@@ -392,3 +392,24 @@ body { display: flex; justify-content: center; align-items: center; overflow: hi
 .ach-item.ready { border-color: var(--gold-bright); box-shadow: 0 0 10px rgba(224,182,77,.32); }
 .ach-item.claimed { opacity: .68; }
 .ach-item .sub { font-size: 10px; }
+
+/* ===== 草莓熊的邮件 ==================================== */
+.mail-hero { display: flex; align-items: center; gap: 10px; padding: 10px; margin-bottom: 9px;
+  border: 1px solid var(--gold); border-radius: 10px;
+  background: radial-gradient(circle at 18% 45%, #6b4a62, #1b342c 72%); box-shadow: var(--shadow); }
+.mail-hero img { width: 74px; height: 74px; object-fit: contain; border-radius: 8px;
+  border: 1px solid var(--gold-bright); background: rgba(255,255,255,.12); }
+.mail-hero-title { font-size: 17px; font-weight: 700; color: var(--gold-bright); letter-spacing: 2px; }
+.mail-hero-sub { font-size: 10px; color: #e7dec5; margin-top: 3px; }
+.panel.infinite-on { border-color: var(--gold-bright); box-shadow: 0 0 12px rgba(224,182,77,.4); }
+.mail-card.unread { border-color: var(--gold-bright); }
+.mail-head { display: flex; align-items: center; gap: 8px; }
+.mail-head img { width: 38px; height: 38px; object-fit: contain; border-radius: 6px;
+  border: 1px solid var(--gold); background: rgba(28,67,58,.12); }
+.mail-title { font-size: 13px; font-weight: 700; color: var(--teal); margin-top: 2px; }
+.mail-dot { font-size: 8px; background: var(--red); color: #fff; padding: 1px 4px; border-radius: 4px; vertical-align: middle; }
+.mail-body { font-size: 11px; line-height: 1.75; color: var(--ink-soft); margin: 7px 0; }
+.mail-attach { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.icon-btn { position: relative; }
+.mail-badge { position: absolute; right: -3px; top: -3px; width: 8px; height: 8px;
+  border-radius: 50%; background: #e05a4a; border: 1px solid #fff; }

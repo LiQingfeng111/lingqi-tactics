@@ -7,6 +7,7 @@ import { getSkills } from '../battle/battleEngine.js';
 import { esc, rewardText, charCard } from './views.js';
 import { ico, resPill, matChip, clsTag, elTag } from './icons.js';
 import { ACHIEVEMENTS, ACH_CATS, achievementInfo } from '../data/achievements.js';
+import { MAILS, mailBadge } from '../data/mail.js';
 
 const timeLeft = ms => {
   if (ms <= 0) return '可领取';
@@ -225,5 +226,36 @@ export function achievementsView(s, app) {
     <div class="row" style="margin-top:4px"><span class="reward-line">${rewardText(a.reward)}</span>
       <button class="btn sm ${a.done && !a.claimed ? 'gold' : ''}" data-act="ach-claim" data-id="${a.id}"
         ${a.done && !a.claimed ? '' : 'disabled'}>${a.claimed ? '已领取' : a.done ? '领取奖励' : '未达成'}</button></div>
+  </div>`).join('')}`;
+}
+
+export function mailView(s) {
+  const infinite = !!s.settings?.infiniteRes;
+  const mails = s.mails || { read: {}, claimed: {} };
+  return `<div class="mail-hero">
+    <img src="./assets/repo/strawberry_bear.png" alt="草莓熊" />
+    <div><div class="mail-hero-title">草莓熊的邮件</div>
+      <div class="mail-hero-sub">「嘿，收藏家！信箱里给你留了点好东西～」</div></div>
+  </div>
+  <div class="panel ${infinite ? 'infinite-on' : ''}">
+    <div class="grow-head"><span>${ico('gem', { size: 14 })}无限补给状态</span>
+      <span class="gold-txt">${infinite ? '已开启 · 货币与活力不扣减' : '未开启 · 真实手游节奏'}</span></div>
+    <div class="sub">开启后，抽卡、升级、考核突破、装备强化、扫荡、商店兑换均不消耗货币与活力；可随时关闭回归真实节奏。</div>
+    <div class="btn-row" style="margin-top:7px">
+      <button class="btn sm ${infinite ? '' : 'gold'}" data-act="mail-infinite-toggle">${infinite ? '关闭无限补给' : '开启无限补给'}</button>
+      <button class="btn sm" data-act="mail-fill-stamina">${ico('stamina', { size: 12 })}补满活力</button>
+    </div>
+  </div>
+  ${MAILS.map(m => `<div class="panel mail-card ${mails.read[m.id] ? '' : 'unread'}">
+    <div class="mail-head"><img src="${m.avatar}" alt="${esc(m.from)}" />
+      <div><b>${esc(m.from)}</b><span class="sub"> · ${esc(m.date)}</span>
+        <div class="mail-title">${esc(m.title)} ${mails.read[m.id] ? '' : '<span class="mail-dot">NEW</span>'}</div></div>
+    </div>
+    <div class="mail-body">${esc(m.body).replace(/\n/g, '<br>')}</div>
+    <div class="mail-attach"><span class="sub">附件：</span><span class="reward-line">${rewardText(m.reward)}</span></div>
+    <div class="btn-row" style="margin-top:7px">
+      <button class="btn sm ${mails.claimed[m.id] ? '' : 'gold'}" data-act="mail-claim" data-id="${m.id}"
+        ${mails.claimed[m.id] ? 'disabled' : ''}>${mails.claimed[m.id] ? '已领取' : m.infinite ? '领取并开启无限补给' : '领取附件'}</button>
+    </div>
   </div>`).join('')}`;
 }

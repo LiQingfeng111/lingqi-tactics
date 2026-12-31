@@ -4,3 +4,5 @@ dist/
 .forge/ledger.lock
 *.log
 .DS_Store
+releases/
+android/app/src/main/assets/public/

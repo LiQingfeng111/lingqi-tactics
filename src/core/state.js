@@ -50,7 +50,8 @@ export function defaultState() {
     home: { lastTeaAt: 0, lastRestAt: 0, lastGalleryAt: 0, galleryCoins: 0 },
     event: { startAt: now, shopBought: {}, miniWins: 0, lastMiniDate: '' },
     inventory: [],
-    settings: { speed: 1, auto: false, music: false, sfx: true },
+    settings: { speed: 1, auto: false, music: false, sfx: true, infiniteRes: false },
+    mails: { read: {}, claimed: {} },
     stats: { battlesWon: 0, battlesLost: 0, ultUsed: 0, sweeps: 0 },
     achievements: {},
     log: [],
@@ -151,13 +152,19 @@ export function addRes(key, amount) {
   save();
 }
 
-export function spendRes(key, amount) {
+export function isInfinite() { return !!_state?.settings?.infiniteRes; }
+
+// 统一扣费入口：开启「草莓熊无限补给」后所有货币与活力不扣减
+export function chargeRes(key, amount) {
   const s = _state;
+  if (isInfinite()) return true;
   if ((s.resources[key] || 0) < amount) return false;
   s.resources[key] -= amount;
   save();
   return true;
 }
+
+export function spendRes(key, amount) { return chargeRes(key, amount); }
 
 export function addCollectorExp(amount) {
   const s = _state;

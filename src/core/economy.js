@@ -1,7 +1,7 @@
 import characters from '../data/characters.json';
 import { GACHA, CURRENCIES } from '../data/constants.js';
 import { SIGNIN_REWARDS, DAILY_MISSIONS, EVENT_SHOP, SHOP_ITEMS, DISPATCH_TASKS, STAGE_BY_ID } from '../data/stages.js';
-import { state, save, addRes, spendRes, grantCharacter, gameNow, todayKey, addCollectorExp, pushLog } from './state.js';
+import { state, save, addRes, spendRes, chargeRes, isInfinite, grantCharacter, gameNow, todayKey, addCollectorExp, pushLog } from './state.js';
 import { makeEquipment } from './progression.js';
 
 const ssrPool = characters.filter(c => c.rarity === '特出');
@@ -39,9 +39,9 @@ export function pullGacha(pool = 'up', count = 1) {
   const tickets = s.resources.ticket || 0;
   const useTickets = Math.min(tickets, count);
   const jadeCost = (count - useTickets) * GACHA.cost;
-  if ((s.resources.jade || 0) < jadeCost) return { ok: false, msg: '请调券或灰珀不足' };
-  s.resources.ticket -= useTickets;
-  s.resources.jade -= jadeCost;
+  if (!isInfinite() && (s.resources.jade || 0) < jadeCost) return { ok: false, msg: '请调券或灰珀不足' };
+  chargeRes('ticket', useTickets);
+  chargeRes('jade', jadeCost);
 
   const results = [];
   for (let i = 0; i < count; i++) {
@@ -152,8 +152,7 @@ export function buyShopItem(market, index) {
   if (!item) return { ok: false, msg: '商品不存在' };
   const key = `shop:${market}:${index}`;
   if ((s.shopBought?.[key] || 0) >= item.limit) return { ok: false, msg: '已达限购' };
-  for (const [k, v] of Object.entries(item.cost)) if ((s.resources[k] || 0) < v) return { ok: false, msg: '材料不足' };
-  for (const [k, v] of Object.entries(item.cost)) s.resources[k] -= v;
+  for (const [k, v] of Object.entries(item.cost)) if (!chargeRes(k, v)) return { ok: false, msg: '材料不足' };
   s.shopBought = s.shopBought || {};
   s.shopBought[key] = (s.shopBought[key] || 0) + 1;
   const got = applyRewards({ [item.item]: item.amount });
@@ -165,8 +164,7 @@ export function buyEventShopItem(index) {
   const s = state(), item = EVENT_SHOP[index];
   if (!item) return { ok: false, msg: '商品不存在' };
   if ((s.event.shopBought[index] || 0) >= item.limit) return { ok: false, msg: '已达限购' };
-  if (s.resources.eventCoin < item.cost) return { ok: false, msg: '岁华笺不足' };
-  s.resources.eventCoin -= item.cost;
+  if (!chargeRes('eventCoin', item.cost)) return { ok: false, msg: '岁华笺不足' };
   s.event.shopBought[index] = (s.event.shopBought[index] || 0) + 1;
   const got = applyRewards({ [item.item]: item.amount });
   save();

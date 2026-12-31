@@ -1,18 +1,19 @@
 import Phaser from 'phaser';
 import characters from '../data/characters.json';
-import { CHAPTERS, EVENT_INFO, EQUIP_RARITY } from '../data/constants.js';
+import { CHAPTERS, EVENT_INFO, EQUIP_RARITY, STAMINA_MAX } from '../data/constants.js';
 import { STAGE_BY_ID, MAIN_STAGES, TRAINING_STAGES, SIGNIN_REWARDS } from '../data/stages.js';
-import { state, load, save, resetState, syncTime, addRes, spendRes, gameNow, exportSave, importSave, grantCharacter, pushLog } from '../core/state.js';
+import { state, load, save, resetState, syncTime, addRes, spendRes, chargeRes, isInfinite, gameNow, exportSave, importSave, grantCharacter, pushLog } from '../core/state.js';
 import { effectiveStats, levelUp, levelUpMax, breakthrough, upgradeSkill, setSchool, addTalent, affinityUp, zhiUp, equipItem, unequip, enhanceEquip, makeEquipment } from '../core/progression.js';
 import { applyRewards, pullGacha, claimSignin, bumpDaily, claimDaily, startDispatch, claimDispatch, buyShopItem, buyEventShopItem, claimHome, sweepStage } from '../core/economy.js';
 import { createBattle, advanceTurn, undo, waitUnit, canUseSkill, activeUnit, timeline, getSkills, autoAct } from '../battle/battleEngine.js';
 import { BattleScene } from '../battle/BattleScene.js';
 import { topbar, bottomNav, homeView, mainView, trainingView, trialsView, rosterView, charDetailView, teamView, formationView, gachaView, RECOMMENDED_FORMATIONS, esc, rewardText } from './views.js';
-import { companyView, eventView, shopView, codexView, signinView, missionsView, settingsView, battleCmdView, devPanelView, achievementsView } from './views2.js';
+import { companyView, eventView, shopView, codexView, signinView, missionsView, settingsView, battleCmdView, devPanelView, achievementsView, mailView } from './views2.js';
 import { chapterMapView } from './mapView.js';
 import { ACHIEVEMENTS, achievementInfo } from '../data/achievements.js';
 import { audio } from '../core/audio.js';
 import { storyLines, TUTORIAL_STEPS } from '../data/story.js';
+import { MAILS } from '../data/mail.js';
 import { DialoguePlayer, tutorialHTML } from './story.js';
 
 const $ = id => document.getElementById(id);
@@ -55,6 +56,12 @@ export class App {
   nav(screen) {
     if (this.battle) this.closeBattle();
     this.screen = screen;
+    if (screen === 'mail') {
+      const s = state();
+      s.mails = s.mails || { read: {}, claimed: {} };
+      for (const m of MAILS) s.mails.read[m.id] = true;
+      save();
+    }
     this.render();
   }
 
@@ -81,6 +88,7 @@ export class App {
       case 'home': return homeView(s, this);
       case 'main': return this.mapMode === 'list' ? mainView(s, this) : chapterMapView(s, this);
       case 'achievements': return achievementsView(s, this);
+      case 'mail': return mailView(s);
       case 'training': return trainingView(s, this);
       case 'trials': return trialsView(s, this);
       case 'roster': return rosterView(s, this);
@@ -125,6 +133,32 @@ export class App {
       case 'chapter': this.mainChapter = +d.id; this.render(); return;
       case 'map-toggle': this.mapMode = this.mapMode === 'map' ? 'list' : 'map'; this.render(); return;
       case 'ach-cat': this.achCat = d.id; this.render(); return;
+      case 'mail-claim': {
+        const m = MAILS.find(x => x.id === d.id);
+        if (!m) return;
+        s.mails = s.mails || { read: {}, claimed: {} };
+        if (s.mails.claimed[m.id]) return;
+        s.mails.claimed[m.id] = true;
+        s.mails.read[m.id] = true;
+        applyRewards(m.reward);
+        if (m.infinite) { s.settings.infiniteRes = true; s.resources.stamina = STAMINA_MAX; }
+        save();
+        audio.play(m.infinite ? 'ssr' : 'reward');
+        this.toast(m.infinite ? '草莓熊的无限补给已开启！货币与活力不再扣减' : '已领取草莓熊的见面礼');
+        this.render(); return;
+      }
+      case 'mail-infinite-toggle': {
+        s.settings.infiniteRes = !s.settings.infiniteRes;
+        save();
+        this.toast(s.settings.infiniteRes ? '无限补给已开启' : '无限补给已关闭，恢复真实节奏');
+        this.render(); return;
+      }
+      case 'mail-fill-stamina': {
+        const add = Math.max(0, STAMINA_MAX - (s.resources.stamina || 0));
+        if (add > 0) addRes('stamina', add);
+        this.toast(`活力已补满 +${add}`);
+        this.render(); return;
+      }
       case 'ach-claim': {
         const a = ACHIEVEMENTS.find(x => x.id === d.id);
         if (!a) return;
@@ -322,8 +356,8 @@ export class App {
       }
       case 'craft': {
         const need = { 良: 1, 优: 2, 盈: 3 }[d.rarity];
-        if ((s.resources.craftBook || 0) < need || s.resources.coin < 600) { this.toast('制造书或冬谷币不足'); return; }
-        s.resources.craftBook -= need; s.resources.coin -= 600;
+        if (!isInfinite() && ((s.resources.craftBook || 0) < need || s.resources.coin < 600)) { this.toast('制造书或冬谷币不足'); return; }
+        chargeRes('craftBook', need); chargeRes('coin', 600);
         const eq = makeEquipment(d.rarity);
         s.inventory.push(eq); save();
         this.toast(`锻造成功：${eq.rarity}·${eq.set}${eq.slot}`); this.render(); return;

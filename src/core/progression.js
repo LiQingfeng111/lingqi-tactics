@@ -1,6 +1,6 @@
 import characters from '../data/characters.json';
 import { LEVEL_CAP, MAX_LEVEL, SCHOOLS, EQUIP_SETS, EQUIP_RARITY, EQUIP_SLOTS, EQUIP_AFFIXES, EQUIP_SET_BONUSES } from '../data/constants.js';
-import { state, save, makeUnitState, addCollectorExp } from './state.js';
+import { state, save, makeUnitState, addCollectorExp, chargeRes, isInfinite } from './state.js';
 
 export const CHAR_BY_ID = Object.fromEntries(characters.map(c => [c.id, c]));
 
@@ -109,8 +109,7 @@ export function levelUp(charId, books = 1) {
     const cap = levelCapOf(u);
     if (u.level >= cap) return { ok: used > 0, msg: `已达考核上限 Lv.${cap}，请先进行考核突破`, used };
     const need = Math.ceil(xpToNext(u.level) / 100);
-    if ((s.resources.exp || 0) < need) return { ok: used > 0, msg: '教材不足', used };
-    s.resources.exp -= need;
+    if (!chargeRes('exp', need)) return { ok: used > 0, msg: '教材不足', used };
     u.xp += 100;
     used++;
     if (u.xp >= xpToNext(u.level)) { u.xp -= xpToNext(u.level); u.level++; addCollectorExp(10); }
@@ -140,11 +139,11 @@ export function breakthrough(charId) {
   const assessCost = 5 + u.breakthrough * 5;
   const clsCost = 2 + u.breakthrough * 2;
   const coinCost = 1000 + u.breakthrough * 1500;
-  if ((s.resources.assess || 0) < assessCost || (s.resources[def.cls] || 0) < clsCost || s.resources.coin < coinCost)
+  if (!isInfinite() && ((s.resources.assess || 0) < assessCost || (s.resources[def.cls] || 0) < clsCost || s.resources.coin < coinCost))
     return { ok: false, msg: `考核材料不足：考核证×${assessCost}、${def.cls}考核材料×${clsCost}、冬谷币×${coinCost}` };
-  s.resources.assess -= assessCost;
-  s.resources[def.cls] -= clsCost;
-  s.resources.coin -= coinCost;
+  chargeRes('assess', assessCost);
+  chargeRes(def.cls, clsCost);
+  chargeRes('coin', coinCost);
   u.breakthrough++;
   addCollectorExp(80);
   save();
@@ -157,10 +156,10 @@ export function upgradeSkill(charId, idx) {
   if (u.skillLevels[idx] >= 5) return { ok: false, msg: '技能已满级' };
   if (u.skillLevels[idx] > u.breakthrough * 2 + 1) return { ok: false, msg: '需先完成考核突破' };
   const cost = { assess: 2 + u.skillLevels[idx] * 2, coin: 400 + u.skillLevels[idx] * 350 };
-  if ((s.resources.assess || 0) < cost.assess || s.resources.coin < cost.coin)
+  if (!isInfinite() && ((s.resources.assess || 0) < cost.assess || s.resources.coin < cost.coin))
     return { ok: false, msg: `材料不足：考核证×${cost.assess}、冬谷币×${cost.coin}` };
-  s.resources.assess -= cost.assess;
-  s.resources.coin -= cost.coin;
+  chargeRes('assess', cost.assess);
+  chargeRes('coin', cost.coin);
   u.skillLevels[idx]++;
   save();
   return { ok: true, msg: `技能提升至 Lv.${u.skillLevels[idx]}` };
@@ -228,8 +227,7 @@ export function enhanceEquip(uid) {
   const s = state(), eq = s.inventory.find(e => e.uid === uid);
   if (!eq || eq.level >= 10) return { ok: false, msg: '已达强化上限' };
   const cost = 300 + eq.level * 250;
-  if (s.resources.coin < cost) return { ok: false, msg: '冬谷币不足' };
-  s.resources.coin -= cost;
+  if (!chargeRes('coin', cost)) return { ok: false, msg: '冬谷币不足' };
   eq.level++;
   save();
   return { ok: true, msg: `强化至 +${eq.level}` };

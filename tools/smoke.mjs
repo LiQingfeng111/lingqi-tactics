@@ -54,7 +54,9 @@ try {
   });
   await cdp('Runtime.enable'); await cdp('Log.enable'); await cdp('Page.enable');
   await cdp('Page.navigate', { url: 'http://127.0.0.1:5173/' });
-  await sleep(1800);
+  await sleep(1000);
+  await evalJS('localStorage.clear(); location.reload();');
+  await sleep(1600);
 
   // 1. 首页
   console.log('HOME:', await evalJS('document.querySelector(".hero-title")?.textContent'));
@@ -147,6 +149,18 @@ try {
   console.log('SWEEP TOAST:', await evalJS('document.querySelector("#toast")?.textContent'));
   await evalJS('__LINGQI__.nav("main"); __LINGQI__.openBattle("m-1-6")'); await sleep(200);
   console.log('STORY PLAYER:', await evalJS('!!document.querySelector(".story-scene") && document.querySelectorAll(".story-top span").length'));
+
+  // 9. 草莓熊的邮件与无限补给
+  await evalJS('__LINGQI__.nav("mail")'); await sleep(150);
+  await shot('mail');
+  console.log('MAIL CARDS:', await evalJS('document.querySelectorAll(".mail-card").length'));
+  await evalJS('__LINGQI__.handle("mail-claim",{id:"strawberry_infinite"})'); await sleep(150);
+  console.log('INFINITE TOPBAR:', await evalJS('document.querySelectorAll(".res-pill b")[0]?.textContent'));
+  await evalJS('__LINGQI__.nav("gacha"); __LINGQI__.handle("pull",{pool:"up",count:"10"})');
+  await sleep(150);
+  console.log('INFINITE AFTER PULL:', await evalJS('document.querySelectorAll(".res-pill b")[1]?.textContent'));
+  await evalJS('__LINGQI__.nav("mail"); __LINGQI__.handle("mail-infinite-toggle",{})'); await sleep(120);
+  console.log('INFINITE OFF:', await evalJS('!document.querySelector(".panel.infinite-on")'));
 
   console.log('CONSOLE ERRORS:', errors.length, errors.slice(0, 5));
 } catch (e) {
