@@ -1,5 +1,6 @@
 import characters from '../data/characters.json';
 import { STAMINA_MAX, STAMINA_REGEN_MS, DAILY_RESET_HOUR, EVENT_INFO } from '../data/constants.js';
+import { cleanGameText } from './text.js';
 
 const SAVE_KEY = 'lingqi_tactics_save_v1';
 
@@ -79,6 +80,8 @@ export function load() {
   const def = defaultState();
   for (const k of Object.keys(def)) if (_state[k] === undefined) _state[k] = def[k];
   for (const k of Object.keys(def.resources)) if (_state.resources[k] === undefined) _state.resources[k] = def.resources[k];
+  // 清洗历史存档中残留的内部资源键名 / 角色 ID
+  if (Array.isArray(_state.log)) for (const l of _state.log) if (l && typeof l.text === 'string') l.text = cleanGameText(l.text);
   syncTime();
   if (!_state._saved) save();
   return _state;
@@ -194,7 +197,7 @@ export function grantCharacter(charId) {
 
 export function pushLog(text) {
   const s = _state;
-  s.log.unshift({ t: gameNow(), text });
+  s.log.unshift({ t: gameNow(), text: cleanGameText(text) });
   if (s.log.length > 40) s.log.length = 40;
 }
 

@@ -4,7 +4,7 @@ import { MAIN_STAGES, TRAINING_STAGES, TRIAL_STAGES, COMPETITION_STAGES, EVENT_S
 import { state, staminaTimer, eventDay, eventRemaining, todayKey, gameNow } from '../core/state.js';
 import { effectiveStats, levelCapOf, talentPoints, xpToNext, equipSetInfo, CHAR_BY_ID } from '../core/progression.js';
 import { getSkills } from '../battle/battleEngine.js';
-import { ico, resPill, rewardHtml, matChip, clsTag, elTag, NAV_ICONS, TILE_ICONS } from './icons.js';
+import { ico, resPill, rewardHtml, matChip, clsTag, elTag, NAV_ICONS, TILE_ICONS, logHtml } from './icons.js';
 import { ACHIEVEMENTS, achievementInfo } from '../data/achievements.js';
 import { mailBadge } from '../data/mail.js';
 
@@ -109,7 +109,7 @@ export function homeView(s, app) {
   </div>
   <div class="panel" style="margin-top:10px">
     <div class="panel-title">馆藏纪事</div>
-    ${s.log.slice(0, 4).map(l => `<div class="sub">· ${esc(l.text)}</div>`).join('') || '<div class="sub">尚无记录，去打第一场战斗吧。</div>'}
+    ${s.log.slice(0, 4).map(l => `<div class="sub log-line">· ${logHtml(l.text)}</div>`).join('') || '<div class="sub">尚无记录，去打第一场战斗吧。</div>'}
   </div>`;
 }
 

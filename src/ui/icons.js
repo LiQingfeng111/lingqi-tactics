@@ -1,6 +1,7 @@
 // 统一图标系统：game-icons.net CC BY 3.0 透明剪影 SVG + CSS mask 着色
 import { CURRENCIES, ELEMENT_META } from '../data/constants.js';
 import { CHAR_BY_ID } from '../core/progression.js';
+import { cleanGameText, currencyKeyByName } from '../core/text.js';
 
 const BASE = './assets/icons/';
 
@@ -67,3 +68,16 @@ export const NAV_ICONS = {
 export const TILE_ICONS = {
   main: 'battle', training: 'book', event: 'eventCoin', gacha: '灵器', team: 'crown', trials: 'trophy',
 };
+
+// 馆藏纪事日志：净化内部代号并把「中文名×数量」渲染成带图标的奖励条目
+export function logHtml(text) {
+  const clean = cleanGameText(text);
+  return clean.split(/((?:[\u4e00-\u9fa5]+)\s*×\s*\d+)/g).map(part => {
+    const m = part.match(/^([\u4e00-\u9fa5]+)\s*×\s*(\d+)$/);
+    if (m) {
+      const key = currencyKeyByName(m[1]);
+      if (key) return `<span class="rw-item">${ico(key, { size: 11 })}${esc(part)}</span>`;
+    }
+    return esc(part);
+  }).join('');
+}

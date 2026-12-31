@@ -162,6 +162,11 @@ try {
   await evalJS('__LINGQI__.nav("mail"); __LINGQI__.handle("mail-infinite-toggle",{})'); await sleep(120);
   console.log('INFINITE OFF:', await evalJS('!document.querySelector(".panel.infinite-on")'));
 
+  // 10. 旧存档英文内部键名日志清洗 + 图标
+  await evalJS('(() => { const k="lingqi_tactics_save_v1"; const raw=JSON.parse(localStorage.getItem(k)); raw.log.unshift({t:Date.now(), text:"通关 来古·初醒：jade×65, coin×132, exp×2"}); localStorage.setItem(k, JSON.stringify(raw)); location.reload(); })()');
+  await sleep(1600);
+  console.log('LOG CLEAN:', await evalJS('(() => { const lines=[...document.querySelectorAll(".log-line")].map(x=>x.textContent); return {hasKey:/\\b(jade|coin|exp|ticket|gem|assess)\\b/.test(lines.join(" ")), hasCn:/灰珀×65/.test(lines.join(" ")) && /冬谷币×132/.test(lines.join(" ")), icons:document.querySelectorAll(".log-line .rw-item").length}; })()'));
+
   console.log('CONSOLE ERRORS:', errors.length, errors.slice(0, 5));
 } catch (e) {
   console.error('SMOKE FAILED:', e);

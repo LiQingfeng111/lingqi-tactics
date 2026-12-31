@@ -24,7 +24,7 @@ export function applyRewards(rewards = {}) {
       continue;
     }
     addRes(k, v);
-    got.push(`${CURRENCIES[k]?.name || k}×${v}`);
+    got.push(`${CURRENCIES[k]?.name || '物资'}×${v}`);
   }
   pushLog('获得：' + got.join('、'));
   save();

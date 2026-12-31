@@ -105,7 +105,7 @@ export function eventView(s, app) {
 export function shopView(s) {
   return `<div class="panel"><div class="panel-title">易物所</div><div class="sub">使用冬谷币、灰珀、冬菇奖章与彩珀兑换养成资源。</div></div>
     ${SHOP_ITEMS.map(g => `<div class="panel"><div class="panel-title">${g.market}</div>
-      ${g.items.map((it, i) => `<div class="row"><span>${it.name} <span class="sub">${Object.entries(it.cost).map(([k, v]) => `${ico(CURRENCIES[k]?.icon || k, { size: 11 })}${CURRENCIES[k]?.name || k}×${v}`).join(' ')} · 限${it.limit}</span></span>
+      ${g.items.map((it, i) => `<div class="row"><span>${it.name} <span class="sub">${Object.entries(it.cost).map(([k, v]) => `${ico(CURRENCIES[k]?.icon || k, { size: 11 })}${CURRENCIES[k]?.name || '物资'}×${v}`).join(' ')} · 限${it.limit}</span></span>
       <button class="btn sm gold" data-act="shop-buy" data-market="${g.market}" data-idx="${i}">兑换</button></div>`).join('')}</div>`).join('')}`;
 }
 
