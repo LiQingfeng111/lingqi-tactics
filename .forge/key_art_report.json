@@ -1,0 +1,37 @@
+[
+  {
+    "name": "logo_title",
+    "code": 0,
+    "output": "{\"status\":\"ok\",\"route\":\"api:openai\",\"artifact\":\"E:\\\\\\u684c\\u9762\\\\\\u6e38\\u620f\\\\lingqi-tactics\\\\public\\\\assets\\\\generated\\\\logo_title\\\\generated.png\",\"sha256\":\"ae246a0c89e5707ca0f4398a7e9fe0b1c8061ccef38cac7912bb96637502660d\",\"estimateUsd\":null,\"kind\":\"image\",\"label\":\"OpenAI API (gpt-image-2.5-sunburst)\",\"model\":\"gpt-image-2.5-sunburst\",\"job\":\"E:\\\\\\u684c\\u9762\\\\\\u6e38\\u620f\\\\lingqi-tactics\\\\public\\\\assets\\\\generated\\\\logo_title\\\\job.json\"}"
+  },
+  {
+    "name": "home_bg",
+    "code": 0,
+    "output": "{\"status\":\"ok\",\"route\":\"api:openai\",\"artifact\":\"E:\\\\\\u684c\\u9762\\\\\\u6e38\\u620f\\\\lingqi-tactics\\\\public\\\\assets\\\\generated\\\\home_bg\\\\generated.png\",\"sha256\":\"7a0d6c07562a68fbc09163d22b336e0715bc511bbbff97239ddab8d6f79fb57c\",\"estimateUsd\":null,\"kind\":\"image\",\"label\":\"OpenAI API (gpt-image-2.5-sunburst)\",\"model\":\"gpt-image-2.5-sunburst\",\"job\":\"E:\\\\\\u684c\\u9762\\\\\\u6e38\\u620f\\\\lingqi-tactics\\\\public\\\\assets\\\\generated\\\\home_bg\\\\job.json\"}"
+  },
+  {
+    "name": "banner_event",
+    "code": 0,
+    "output": "{\"status\":\"ok\",\"route\":\"api:openai\",\"artifact\":\"E:\\\\\\u684c\\u9762\\\\\\u6e38\\u620f\\\\lingqi-tactics\\\\public\\\\assets\\\\generated\\\\banner_event\\\\generated.png\",\"sha256\":\"3109de6903d9be06332aa026df4ca64d758f8d14d6e299e95632ffc9ddf63dc5\",\"estimateUsd\":null,\"kind\":\"image\",\"label\":\"OpenAI API (gpt-image-2.5-sunburst)\",\"model\":\"gpt-image-2.5-sunburst\",\"job\":\"E:\\\\\\u684c\\u9762\\\\\\u6e38\\u620f\\\\lingqi-tactics\\\\public\\\\assets\\\\generated\\\\banner_event\\\\job.json\"}"
+  },
+  {
+    "name": "banner_checkin",
+    "code": 0,
+    "output": "{\"status\":\"ok\",\"route\":\"api:openai\",\"artifact\":\"E:\\\\\\u684c\\u9762\\\\\\u6e38\\u620f\\\\lingqi-tactics\\\\public\\\\assets\\\\generated\\\\banner_checkin\\\\generated.png\",\"sha256\":\"e4275e820d6a36e0f8773000ab0186167b9fb8d19ab2788e414949f499572a0f\",\"estimateUsd\":null,\"kind\":\"image\",\"label\":\"OpenAI API (gpt-image-2.5-sunburst)\",\"model\":\"gpt-image-2.5-sunburst\",\"job\":\"E:\\\\\\u684c\\u9762\\\\\\u6e38\\u620f\\\\lingqi-tactics\\\\public\\\\assets\\\\generated\\\\banner_checkin\\\\job.json\"}"
+  },
+  {
+    "name": "map_forest",
+    "code": 0,
+    "output": "{\"status\":\"ok\",\"route\":\"api:openai\",\"artifact\":\"E:\\\\\\u684c\\u9762\\\\\\u6e38\\u620f\\\\lingqi-tactics\\\\public\\\\assets\\\\generated\\\\map_forest\\\\generated.png\",\"sha256\":\"41806205add5011dcee271fff69dee0921327c67538df87d5099bbfdcbfaa8f5\",\"estimateUsd\":null,\"kind\":\"image\",\"label\":\"OpenAI API (gpt-image-2.5-sunburst)\",\"model\":\"gpt-image-2.5-sunburst\",\"job\":\"E:\\\\\\u684c\\u9762\\\\\\u6e38\\u620f\\\\lingqi-tactics\\\\public\\\\assets\\\\generated\\\\map_forest\\\\job.json\"}"
+  },
+  {
+    "name": "map_ruins",
+    "code": 0,
+    "output": "{\"status\":\"ok\",\"route\":\"api:openai\",\"artifact\":\"E:\\\\\\u684c\\u9762\\\\\\u6e38\\u620f\\\\lingqi-tactics\\\\public\\\\assets\\\\generated\\\\map_ruins\\\\generated.png\",\"sha256\":\"1304987a0096aa74937b79aa923a2cbbfcd659c81b9c2f9a9fc7ec5c63a2711b\",\"estimateUsd\":null,\"kind\":\"image\",\"label\":\"OpenAI API (gpt-image-2.5-sunburst)\",\"model\":\"gpt-image-2.5-sunburst\",\"job\":\"E:\\\\\\u684c\\u9762\\\\\\u6e38\\u620f\\\\lingqi-tactics\\\\public\\\\assets\\\\generated\\\\map_ruins\\\\job.json\"}"
+  },
+  {
+    "name": "map_snow",
+    "code": 0,
+    "output": "{\"status\":\"ok\",\"route\":\"api:openai\",\"artifact\":\"E:\\\\\\u684c\\u9762\\\\\\u6e38\\u620f\\\\lingqi-tactics\\\\public\\\\assets\\\\generated\\\\map_snow\\\\generated.png\",\"sha256\":\"5a04d674f454f49f7e184a49093269a268d032ad44c25926d4c4dadd72ee743f\",\"estimateUsd\":null,\"kind\":\"image\",\"label\":\"OpenAI API (gpt-image-2.5-sunburst)\",\"model\":\"gpt-image-2.5-sunburst\",\"job\":\"E:\\\\\\u684c\\u9762\\\\\\u6e38\\u620f\\\\lingqi-tactics\\\\public\\\\assets\\\\generated\\\\map_snow\\\\job.json\"}"
+  }
+]

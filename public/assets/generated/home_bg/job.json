@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "provider": "openai",
+  "kind": "image",
+  "route": "rest",
+  "apiBase": "https://aiacc.space/v1",
+  "endpoint": "https://aiacc.space/v1/images/generations",
+  "requestedModel": "gpt-image-2.5-sunburst",
+  "options": {
+    "model": "gpt-image-2.5-sunburst",
+    "n": 1,
+    "output_format": "png",
+    "size": "1024x1024"
+  },
+  "promptSha256": "e344cd9888ab72d66e1995efcd9410b599e7463e5b70427de7bd12e300d730f0",
+  "references": [],
+  "lastFrame": null,
+  "keyEnv": "OPENAI_API_KEY",
+  "paidRequests": 1,
+  "automaticPostRetries": 0,
+  "outDir": "E:\\桌面\\游戏\\lingqi-tactics\\public\\assets\\generated\\home_bg",
+  "execution": "execute",
+  "capability": {
+    "verifiedAt": "2026-10-06",
+    "docs": [
+      "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst"
+    ],
+    "async": false
+  },
+  "pricing": {
+    "unit": "output_image",
+    "quantity": 1,
+    "qualifiers": {
+      "quality": null,
+      "size": "1024x1024"
+    },
+    "inputs": null,
+    "note": "input image and text tokens are not included"
+  },
+  "fingerprint": "a3d2abb3370de1d9ca0472ade0883e89e6e63110a7936ca7a0db9071dafc222a",
+  "estimate": {
+    "usd": null,
+    "currency": "USD",
+    "basis": "unpriced: no verified price row for openai/gpt-image-2.5-sunburst output_image(size=1024x1024); known rows: output_image(quality=high,size=1024x1024) 0.0527; output_image(quality=low,size=1024x1024) 0.0059; output_image(quality=max,size=1024x1024) 0.2107; output_image(quality=medium,size=1024x1024) 0.0132; output_image(quality=xhigh,size=1024x1024) 0.0937",
+    "pricesVersion": "2026-12-27",
+    "items": []
+  },
+  "consent": {
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "calls": 1,
+    "estimateUsd": null,
+    "apiHost": "aiacc.space"
+  },
+  "status": "done",
+  "clientRequestId": "f6257005fdb0459ba55bcfb9c0a4a13b",
+  "receipt": {
+    "startedAt": "2026-12-31T13:05:40.076Z",
+    "submittedAt": "2026-12-31T13:05:40.099Z",
+    "completedAt": "2026-12-31T13:06:14.569Z",
+    "wallMs": 34493,
+    "providerMs": 26223,
+    "attempt": 1,
+    "purpose": "route_media image",
+    "toolVersion": "generate_media/1.2.1",
+    "outcomeCode": "ok"
+  },
+  "ledger": {
+    "projectDir": "E:\\桌面\\游戏\\lingqi-tactics",
+    "reservationId": "7bd42af7ea5f4d52b3b84b153aebb0e9",
+    "status": "done"
+  },
+  "artifact": {
+    "path": "generated.png",
+    "bytes": 3232043,
+    "sha256": "7a0d6c07562a68fbc09163d22b336e0715bc511bbbff97239ddab8d6f79fb57c",
+    "size": [
+      1024,
+      1024
+    ],
+    "format": "PNG",
+    "hasAlphaChannel": false
+  },
+  "returnedModel": "gpt-image-2.5-sunburst",
+  "providerUsage": {
+    "input_tokens": 0,
+    "output_tokens": 1000,
+    "total_tokens": 1000
+  }
+}

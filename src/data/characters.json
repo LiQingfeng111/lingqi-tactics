@@ -1,0 +1,1617 @@
+[
+ {
+  "id": "blastoise",
+  "index": 1,
+  "name": "水箭龟",
+  "nameEn": "blastoise",
+  "spriteId": 9,
+  "rarity": "常驻",
+  "cls": "宿卫",
+  "element": "风",
+  "elementColor": "#63b8a6",
+  "types": [
+   "水"
+  ],
+  "healer": false,
+  "role": "防护",
+  "stats": {
+   "hp": 227,
+   "atk": 41,
+   "def": 59,
+   "spd": 31
+  },
+  "move": 2,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "破壳",
+   "泡沫光线",
+   "火箭头槌"
+  ],
+  "desc": "从龟壳上的大炮里放出的喷射水流足以贯穿厚实的铁板。",
+  "category": "普通",
+  "region": "关东"
+ },
+ {
+  "id": "snorlax",
+  "index": 2,
+  "name": "卡比兽",
+  "nameEn": "snorlax",
+  "spriteId": 143,
+  "rarity": "优良",
+  "cls": "宿卫",
+  "element": "林",
+  "elementColor": "#74a94b",
+  "types": [
+   "一般"
+  ],
+  "healer": false,
+  "role": "防护",
+  "stats": {
+   "hp": 406,
+   "atk": 52,
+   "def": 48,
+   "spd": 21
+  },
+  "move": 2,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "吞下",
+   "循序渐进",
+   "破坏死光"
+  ],
+  "desc": "拥有一个结实的胃，即使吃了发霉腐烂的东西，也完全不会吃坏肚子。",
+  "category": "普通",
+  "region": "关东"
+ },
+ {
+  "id": "rhydon",
+  "index": 3,
+  "name": "钻角犀兽",
+  "nameEn": "rhydon",
+  "spriteId": 112,
+  "rarity": "常驻",
+  "cls": "宿卫",
+  "element": "山",
+  "elementColor": "#b08a55",
+  "types": [
+   "地面",
+   "岩石"
+  ],
+  "healer": false,
+  "role": "防护",
+  "stats": {
+   "hp": 276,
+   "atk": 55,
+   "def": 68,
+   "spd": 23
+  },
+  "move": 2,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "隐形岩",
+   "咬碎",
+   "超极冲击"
+  ],
+  "desc": "全身被铠甲般的皮肤保护着。甚至能在２０００度的熔岩里生存。",
+  "category": "普通",
+  "region": "关东"
+ },
+ {
+  "id": "steelix",
+  "index": 4,
+  "name": "大钢蛇",
+  "nameEn": "steelix",
+  "spriteId": 208,
+  "rarity": "常驻",
+  "cls": "宿卫",
+  "element": "山",
+  "elementColor": "#b08a55",
+  "types": [
+   "钢",
+   "地面"
+  ],
+  "healer": false,
+  "role": "防护",
+  "stats": {
+   "hp": 219,
+   "atk": 41,
+   "def": 100,
+   "spd": 21
+  },
+  "move": 2,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "隐形岩",
+   "雷牙",
+   "舍身攻击"
+  ],
+  "desc": "人们认为它的身体是因为堆积了很多和泥土一起吞下的铁元素，才会发生变化的。",
+  "category": "普通",
+  "region": "城都"
+ },
+ {
+  "id": "tyranitar",
+  "index": 5,
+  "name": "班基拉斯",
+  "nameEn": "tyranitar",
+  "spriteId": 248,
+  "rarity": "优良",
+  "cls": "宿卫",
+  "element": "山",
+  "elementColor": "#b08a55",
+  "types": [
+   "岩石",
+   "恶"
+  ],
+  "healer": false,
+  "role": "防护",
+  "stats": {
+   "hp": 285,
+   "atk": 60,
+   "def": 68,
+   "spd": 28
+  },
+  "move": 2,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "鬼脸",
+   "跺脚",
+   "超极冲击"
+  ],
+  "desc": "当它带着巨大轰鸣声迈开脚步，就连大山都会为之崩裂，周围的地形也会因此改变。",
+  "category": "准神",
+  "region": "城都"
+ },
+ {
+  "id": "swampert",
+  "index": 6,
+  "name": "巨沼怪",
+  "nameEn": "swampert",
+  "spriteId": 260,
+  "rarity": "常驻",
+  "cls": "宿卫",
+  "element": "风",
+  "elementColor": "#63b8a6",
+  "types": [
+   "水",
+   "地面"
+  ],
+  "healer": false,
+  "role": "防护",
+  "stats": {
+   "hp": 266,
+   "atk": 49,
+   "def": 55,
+   "spd": 28
+  },
+  "move": 2,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "忍忍",
+   "泥巴爆弹",
+   "水炮"
+  ],
+  "desc": "Swampert predicts storms by sensing subtle differences in thesounds of waves and tidal winds with its fins. If a storm isapproaching, it piles up boulders to protect itself.",
+  "category": "普通",
+  "region": "丰缘"
+ },
+ {
+  "id": "aggron",
+  "index": 7,
+  "name": "波士可多拉",
+  "nameEn": "aggron",
+  "spriteId": 306,
+  "rarity": "常驻",
+  "cls": "宿卫",
+  "element": "山",
+  "elementColor": "#b08a55",
+  "types": [
+   "钢",
+   "岩石"
+  ],
+  "healer": false,
+  "role": "防护",
+  "stats": {
+   "hp": 210,
+   "atk": 49,
+   "def": 92,
+   "spd": 26
+  },
+  "move": 2,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "守住",
+   "铁头功",
+   "舍身攻击"
+  ],
+  "desc": "很久以前，有位国王由于希望像波士可多拉一样强大而戴上了模仿它的头部制成的头盔。",
+  "category": "普通",
+  "region": "丰缘"
+ },
+ {
+  "id": "milotic",
+  "index": 8,
+  "name": "美纳斯",
+  "nameEn": "milotic",
+  "spriteId": 350,
+  "rarity": "优良",
+  "cls": "宿卫",
+  "element": "风",
+  "elementColor": "#63b8a6",
+  "types": [
+   "水"
+  ],
+  "healer": true,
+  "role": "治疗",
+  "stats": {
+   "hp": 275,
+   "atk": 49,
+   "def": 54,
+   "spd": 32
+  },
+  "move": 2,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "水柱圈",
+   "魅惑之音",
+   "水炮"
+  ],
+  "desc": "据说目睹了美纳斯美丽身姿的人，心中一切的愤恨都能得到抚慰。",
+  "category": "普通",
+  "region": "丰缘"
+ },
+ {
+  "id": "blissey",
+  "index": 9,
+  "name": "幸福蛋",
+  "nameEn": "blissey",
+  "spriteId": 242,
+  "rarity": "常驻",
+  "cls": "宿卫",
+  "element": "林",
+  "elementColor": "#74a94b",
+  "types": [
+   "一般"
+  ],
+  "healer": true,
+  "role": "治疗",
+  "stats": {
+   "hp": 559,
+   "atk": 38,
+   "def": 23,
+   "spd": 27
+  },
+  "move": 2,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "摇尾巴",
+   "拍击",
+   "珍藏"
+  ],
+  "desc": "会生下装满幸福的奇妙之蛋。据说，吃下它的蛋的人，能够对所有人都温柔相待。",
+  "category": "普通",
+  "region": "城都"
+ },
+ {
+  "id": "registeel",
+  "index": 10,
+  "name": "雷吉斯奇鲁",
+  "nameEn": "registeel",
+  "spriteId": 379,
+  "rarity": "常驻",
+  "cls": "宿卫",
+  "element": "山",
+  "elementColor": "#b08a55",
+  "types": [
+   "钢"
+  ],
+  "healer": false,
+  "role": "防护",
+  "stats": {
+   "hp": 229,
+   "atk": 38,
+   "def": 80,
+   "spd": 26
+  },
+  "move": 2,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "铁壁",
+   "光泽电炮",
+   "大爆炸"
+  ],
+  "desc": "据说诞生于地幔之中，在距今约１万年前现身于地面之上。",
+  "category": "二级神",
+  "region": "丰缘"
+ },
+ {
+  "id": "charizard",
+  "index": 11,
+  "name": "喷火龙",
+  "nameEn": "charizard",
+  "spriteId": 6,
+  "rarity": "特出",
+  "cls": "轻锐",
+  "element": "火",
+  "elementColor": "#d96a43",
+  "types": [
+   "火",
+   "飞行"
+  ],
+  "healer": false,
+  "role": "突击",
+  "stats": {
+   "hp": 189,
+   "atk": 78,
+   "def": 39,
+   "spd": 50
+  },
+  "move": 4,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "鬼脸",
+   "劈开",
+   "爆炎电击"
+  ],
+  "desc": "能用翅膀飞到距地面１４００米的高度。会吐出高温火焰。",
+  "category": "普通",
+  "region": "关东"
+ },
+ {
+  "id": "blaziken",
+  "index": 12,
+  "name": "火焰鸡",
+  "nameEn": "blaziken",
+  "spriteId": 257,
+  "rarity": "优良",
+  "cls": "轻锐",
+  "element": "火",
+  "elementColor": "#d96a43",
+  "types": [
+   "火",
+   "格斗"
+  ],
+  "healer": false,
+  "role": "突击",
+  "stats": {
+   "hp": 179,
+   "atk": 77,
+   "def": 34,
+   "spd": 45
+  },
+  "move": 4,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "健美",
+   "火焰拳",
+   "飞膝撞"
+  ],
+  "desc": "Blaziken has incredibly strong legs—it can easily clear a30-story building in one leap. This Pokémon’s blazing punchesleave its foes scorched and blackened.",
+  "category": "普通",
+  "region": "丰缘"
+ },
+ {
+  "id": "sceptile",
+  "index": 13,
+  "name": "蜥蜴王",
+  "nameEn": "sceptile",
+  "spriteId": 254,
+  "rarity": "优良",
+  "cls": "轻锐",
+  "element": "林",
+  "elementColor": "#74a94b",
+  "types": [
+   "草"
+  ],
+  "healer": false,
+  "role": "突击",
+  "stats": {
+   "hp": 164,
+   "atk": 70,
+   "def": 32,
+   "spd": 56
+  },
+  "move": 4,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "高速移动",
+   "再三嘱咐‎",
+   "叶暴风"
+  ],
+  "desc": "Sceptile has seeds growing on its back. They are said to bebursting with nutrients that revitalize trees. This Pokémonraises the trees in a forest with loving care.",
+  "category": "普通",
+  "region": "丰缘"
+ },
+ {
+  "id": "garchomp",
+  "index": 14,
+  "name": "烈咬陆鲨",
+  "nameEn": "garchomp",
+  "spriteId": 445,
+  "rarity": "特出",
+  "cls": "轻锐",
+  "element": "火",
+  "elementColor": "#d96a43",
+  "types": [
+   "龙",
+   "地面"
+  ],
+  "healer": false,
+  "role": "突击",
+  "stats": {
+   "hp": 237,
+   "atk": 88,
+   "def": 44,
+   "spd": 51
+  },
+  "move": 4,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "双重劈",
+   "龙爪",
+   "龙鳞之怒"
+  ],
+  "desc": "身手在陆地上也很矫捷，在雪山上会赶在身体冻僵前干掉猎物并返回住处。",
+  "category": "准神",
+  "region": "神奥"
+ },
+ {
+  "id": "dragonite",
+  "index": 15,
+  "name": "快龙",
+  "nameEn": "dragonite",
+  "spriteId": 149,
+  "rarity": "优良",
+  "cls": "轻锐",
+  "element": "火",
+  "elementColor": "#d96a43",
+  "types": [
+   "龙",
+   "飞行"
+  ],
+  "healer": false,
+  "role": "突击",
+  "stats": {
+   "hp": 195,
+   "atk": 84,
+   "def": 41,
+   "spd": 45
+  },
+  "move": 4,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "高速移动",
+   "雷光掌",
+   "破坏死光"
+  ],
+  "desc": "被称为大海的化身。很多船都会把快龙的雕像设置在船头。",
+  "category": "准神",
+  "region": "关东"
+ },
+ {
+  "id": "lucario",
+  "index": 16,
+  "name": "路卡利欧",
+  "nameEn": "lucario",
+  "spriteId": 448,
+  "rarity": "特出",
+  "cls": "轻锐",
+  "element": "风",
+  "elementColor": "#63b8a6",
+  "types": [
+   "格斗",
+   "钢"
+  ],
+  "healer": false,
+  "role": "突击",
+  "stats": {
+   "hp": 176,
+   "atk": 81,
+   "def": 36,
+   "spd": 48
+  },
+  "move": 4,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "赌命",
+   "升力拳",
+   "近身打"
+  ],
+  "desc": "他能理解人类的想法，因此只会去亲近内心端正的训练家。",
+  "category": "普通",
+  "region": "神奥"
+ },
+ {
+  "id": "rayquaza",
+  "index": 17,
+  "name": "烈空坐",
+  "nameEn": "rayquaza",
+  "spriteId": 384,
+  "rarity": "特出",
+  "cls": "轻锐",
+  "element": "火",
+  "elementColor": "#d96a43",
+  "types": [
+   "龙",
+   "飞行"
+  ],
+  "healer": false,
+  "role": "突击",
+  "stats": {
+   "hp": 232,
+   "atk": 98,
+   "def": 42,
+   "spd": 49
+  },
+  "move": 4,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "龙卷风",
+   "高音",
+   "破坏死光"
+  ],
+  "desc": "It flies forever through the ozone layer, consumingmeteoroids for sustenance. The many meteoroidsin its body provide the energy it needs to Mega Evolve.",
+  "category": "一级神",
+  "region": "丰缘"
+ },
+ {
+  "id": "aerodactyl",
+  "index": 18,
+  "name": "化石翼龙",
+  "nameEn": "aerodactyl",
+  "spriteId": 142,
+  "rarity": "常驻",
+  "cls": "轻锐",
+  "element": "山",
+  "elementColor": "#b08a55",
+  "types": [
+   "岩石",
+   "飞行"
+  ],
+  "healer": false,
+  "role": "突击",
+  "stats": {
+   "hp": 167,
+   "atk": 66,
+   "def": 30,
+   "spd": 59
+  },
+  "move": 4,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "滚石",
+   "铁头",
+   "超极冲击"
+  ],
+  "desc": "长着锯子般的牙齿。甚至连钢属性宝可梦的皮肤都会被它的牙齿撕成碎片。",
+  "category": "普通",
+  "region": "关东"
+ },
+ {
+  "id": "weavile",
+  "index": 19,
+  "name": "玛狃拉",
+  "nameEn": "weavile",
+  "spriteId": 461,
+  "rarity": "常驻",
+  "cls": "轻锐",
+  "element": "暗",
+  "elementColor": "#8c6fa8",
+  "types": [
+   "恶",
+   "冰"
+  ],
+  "healer": false,
+  "role": "突击",
+  "stats": {
+   "hp": 153,
+   "atk": 72,
+   "def": 30,
+   "spd": 58
+  },
+  "move": 4,
+  "range": 1,
+  "damageType": "物理",
+  "skillNames": [
+   "噪音",
+   "报仇",
+   "暴风雪"
+  ],
+  "desc": "通过用爪子留下记号来与伙伴联络。据说记号的种类有５００种以上。",
+  "category": "普通",
+  "region": "神奥"
+ },
+ {
+  "id": "pikachu",
+  "index": 20,
+  "name": "皮卡丘",
+  "nameEn": "pikachu",
+  "spriteId": 25,
+  "rarity": "优良",
+  "cls": "远击",
+  "element": "光",
+  "elementColor": "#e0b64d",
+  "types": [
+   "电"
+  ],
+  "healer": false,
+  "role": "狙击",
+  "stats": {
+   "hp": 101,
+   "atk": 49,
+   "def": 22,
+   "spd": 40
+  },
+  "move": 2,
+  "range": 3,
+  "damageType": "物理",
+  "skillNames": [
+   "诡计",
+   "高速星星",
+   "打雷"
+  ],
+  "desc": "皮卡丘们把尾巴贴在一起交换电流，其实是在互相打招呼。",
+  "category": "普通",
+  "region": "关东"
+ },
+ {
+  "id": "arcanine",
+  "index": 21,
+  "name": "风速狗",
+  "nameEn": "arcanine",
+  "spriteId": 59,
+  "rarity": "优良",
+  "cls": "远击",
+  "element": "火",
+  "elementColor": "#d96a43",
+  "types": [
+   "火"
+  ],
+  "healer": false,
+  "role": "狙击",
+  "stats": {
+   "hp": 173,
+   "atk": 75,
+   "def": 33,
+   "spd": 42
+  },
+  "move": 2,
+  "range": 3,
+  "damageType": "物理",
+  "skillNames": [
+   "帮助",
+   "神速",
+   "燃尽"
+  ],
+  "desc": "从古时候起就是俘获了众多人心的美丽宝可梦。能像飞一样轻巧地奔跑。",
+  "category": "普通",
+  "region": "关东"
+ },
+ {
+  "id": "jolteon",
+  "index": 22,
+  "name": "雷伊布",
+  "nameEn": "jolteon",
+  "spriteId": 135,
+  "rarity": "常驻",
+  "cls": "远击",
+  "element": "光",
+  "elementColor": "#e0b64d",
+  "types": [
+   "电"
+  ],
+  "healer": false,
+  "role": "狙击",
+  "stats": {
+   "hp": 131,
+   "atk": 70,
+   "def": 26,
+   "spd": 50
+  },
+  "move": 2,
+  "range": 3,
+  "damageType": "物理",
+  "skillNames": [
+   "帮助",
+   "咬咬",
+   "珍藏"
+  ],
+  "desc": "能够吸入空气中的负离子，有时会吐出大约有１００００伏特的高压电。",
+  "category": "普通",
+  "region": "关东"
+ },
+ {
+  "id": "starmie",
+  "index": 23,
+  "name": "宝石海星",
+  "nameEn": "starmie",
+  "spriteId": 121,
+  "rarity": "常驻",
+  "cls": "远击",
+  "element": "风",
+  "elementColor": "#63b8a6",
+  "types": [
+   "水",
+   "超能力"
+  ],
+  "healer": false,
+  "role": "狙击",
+  "stats": {
+   "hp": 125,
+   "atk": 66,
+   "def": 32,
+   "spd": 47
+  },
+  "move": 2,
+  "range": 3,
+  "damageType": "物理",
+  "skillNames": [
+   "奇异光线",
+   "幻象光",
+   "水炮"
+  ],
+  "desc": "会高速旋转着身体一边游泳一边吸收微小的浮游生物。",
+  "category": "普通",
+  "region": "关东"
+ },
+ {
+  "id": "kingdra",
+  "index": 24,
+  "name": "刺龙王",
+  "nameEn": "kingdra",
+  "spriteId": 230,
+  "rarity": "常驻",
+  "cls": "远击",
+  "element": "风",
+  "elementColor": "#63b8a6",
+  "types": [
+   "水",
+   "龙"
+  ],
+  "healer": false,
+  "role": "狙击",
+  "stats": {
+   "hp": 143,
+   "atk": 64,
+   "def": 34,
+   "spd": 39
+  },
+  "move": 2,
+  "range": 3,
+  "damageType": "物理",
+  "skillNames": [
+   "集气",
+   "龙吸",
+   "波动冲"
+  ],
+  "desc": "身上掉下的鳞片闪耀着高雅而有深度的光泽，甚至会被拿去进献给王族。",
+  "category": "普通",
+  "region": "城都"
+ },
+ {
+  "id": "flygon",
+  "index": 25,
+  "name": "沙漠蜻蜓",
+  "nameEn": "flygon",
+  "spriteId": 330,
+  "rarity": "常驻",
+  "cls": "远击",
+  "element": "山",
+  "elementColor": "#b08a55",
+  "types": [
+   "地面",
+   "龙"
+  ],
+  "healer": false,
+  "role": "狙击",
+  "stats": {
+   "hp": 150,
+   "atk": 66,
+   "def": 30,
+   "spd": 43
+  },
+  "move": 2,
+  "range": 3,
+  "damageType": "物理",
+  "skillNames": [
+   "磨砺",
+   "咬碎",
+   "破坏死光"
+  ],
+  "desc": "由于它挥动翅膀的声音好似女性优美的歌声，因此被称为沙漠精灵。",
+  "category": "普通",
+  "region": "丰缘"
+ },
+ {
+  "id": "salamence",
+  "index": 26,
+  "name": "暴飞龙",
+  "nameEn": "salamence",
+  "spriteId": 373,
+  "rarity": "优良",
+  "cls": "远击",
+  "element": "火",
+  "elementColor": "#d96a43",
+  "types": [
+   "龙",
+   "飞行"
+  ],
+  "healer": false,
+  "role": "狙击",
+  "stats": {
+   "hp": 180,
+   "atk": 87,
+   "def": 33,
+   "spd": 43
+  },
+  "move": 2,
+  "range": 3,
+  "damageType": "物理",
+  "skillNames": [
+   "鬼脸",
+   "咬碎",
+   "龙鳞之怒"
+  ],
+  "desc": "虽然在空中翱翔能够让它乐在其中，但是一旦被惹怒，就会大闹一番，不可收拾。",
+  "category": "准神",
+  "region": "丰缘"
+ },
+ {
+  "id": "latios",
+  "index": 27,
+  "name": "拉帝欧斯",
+  "nameEn": "latios",
+  "spriteId": 381,
+  "rarity": "优良",
+  "cls": "远击",
+  "element": "火",
+  "elementColor": "#d96a43",
+  "types": [
+   "龙",
+   "超能力"
+  ],
+  "healer": false,
+  "role": "狙击",
+  "stats": {
+   "hp": 160,
+   "atk": 85,
+   "def": 33,
+   "spd": 45
+  },
+  "move": 2,
+  "range": 3,
+  "damageType": "物理",
+  "skillNames": [
+   "龙之舞",
+   "单纯光线",
+   "幻象术"
+  ],
+  "desc": "Latios will only open its heart to a Trainer with acompassionate spirit. This Pokémon can fly faster than ajet plane by folding its forelegs to minimize air resistance.",
+  "category": "二级神",
+  "region": "丰缘"
+ },
+ {
+  "id": "magnezone",
+  "index": 28,
+  "name": "自爆磁怪",
+  "nameEn": "magnezone",
+  "spriteId": 462,
+  "rarity": "常驻",
+  "cls": "远击",
+  "element": "光",
+  "elementColor": "#e0b64d",
+  "types": [
+   "电",
+   "钢"
+  ],
+  "healer": false,
+  "role": "狙击",
+  "stats": {
+   "hp": 137,
+   "atk": 79,
+   "def": 39,
+   "spd": 33
+  },
+  "move": 2,
+  "range": 3,
+  "damageType": "物理",
+  "skillNames": [
+   "金属音",
+   "磁铁爆弹",
+   "电磁炮"
+  ],
+  "desc": "人们认为，它是因为受到特殊磁场的影响，身体的分子构造发生了变化，才进化成这样的。",
+  "category": "普通",
+  "region": "神奥"
+ },
+ {
+  "id": "raichu",
+  "index": 29,
+  "name": "雷丘",
+  "nameEn": "raichu",
+  "spriteId": 26,
+  "rarity": "常驻",
+  "cls": "远击",
+  "element": "光",
+  "elementColor": "#e0b64d",
+  "types": [
+   "电"
+  ],
+  "healer": false,
+  "role": "狙击",
+  "stats": {
+   "hp": 125,
+   "atk": 61,
+   "def": 24,
+   "spd": 45
+  },
+  "move": 2,
+  "range": 3,
+  "damageType": "物理",
+  "skillNames": [
+   "光墙",
+   "佯攻",
+   "打雷"
+  ],
+  "desc": "如果电囊空了，它就会直直地竖起尾巴，收集空气中的电流。",
+  "category": "普通",
+  "region": "关东"
+ },
+ {
+  "id": "mewtwo",
+  "index": 30,
+  "name": "超梦",
+  "nameEn": "mewtwo",
+  "spriteId": 150,
+  "rarity": "特出",
+  "cls": "构术",
+  "element": "暗",
+  "elementColor": "#8c6fa8",
+  "types": [
+   "超能力"
+  ],
+  "healer": false,
+  "role": "术师",
+  "stats": {
+   "hp": 221,
+   "atk": 95,
+   "def": 40,
+   "spd": 48
+  },
+  "move": 3,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "神秘护身",
+   "念力",
+   "先知"
+  ],
+  "desc": "超梦的基因几乎和梦幻完全一样，但是大小和性格却迥异得让人吃惊。",
+  "category": "一级神",
+  "region": "关东"
+ },
+ {
+  "id": "gengar",
+  "index": 31,
+  "name": "耿鬼",
+  "nameEn": "gengar",
+  "spriteId": 94,
+  "rarity": "优良",
+  "cls": "构术",
+  "element": "暗",
+  "elementColor": "#8c6fa8",
+  "types": [
+   "幽灵",
+   "毒"
+  ],
+  "healer": false,
+  "role": "术师",
+  "stats": {
+   "hp": 142,
+   "atk": 78,
+   "def": 29,
+   "spd": 44
+  },
+  "move": 3,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "痛恨",
+   "惊吓",
+   "食梦"
+  ],
+  "desc": "据说它会为了夺取山中遇难者的生命而从黑暗中出现。",
+  "category": "普通",
+  "region": "关东"
+ },
+ {
+  "id": "gardevoir",
+  "index": 32,
+  "name": "沙奈朵",
+  "nameEn": "gardevoir",
+  "spriteId": 282,
+  "rarity": "特出",
+  "cls": "构术",
+  "element": "暗",
+  "elementColor": "#8c6fa8",
+  "types": [
+   "超能力",
+   "妖精"
+  ],
+  "healer": true,
+  "role": "治疗",
+  "stats": {
+   "hp": 164,
+   "atk": 81,
+   "def": 33,
+   "spd": 36
+  },
+  "move": 3,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "治愈波动",
+   "魔法叶",
+   "先知"
+  ],
+  "desc": "如果是为了保护训练家，它就会用尽自己的精神力量制造出小型黑洞。",
+  "category": "普通",
+  "region": "丰缘"
+ },
+ {
+  "id": "alakazam",
+  "index": 33,
+  "name": "胡地",
+  "nameEn": "alakazam",
+  "spriteId": 65,
+  "rarity": "优良",
+  "cls": "构术",
+  "element": "暗",
+  "elementColor": "#8c6fa8",
+  "types": [
+   "超能力"
+  ],
+  "healer": false,
+  "role": "术师",
+  "stats": {
+   "hp": 135,
+   "atk": 80,
+   "def": 25,
+   "spd": 46
+  },
+  "move": 3,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "闪光",
+   "骗术",
+   "先知"
+  ],
+  "desc": "会操纵强大的超能力。据说它双手握着的汤勺就是用那力量制造出来的。",
+  "category": "普通",
+  "region": "关东"
+ },
+ {
+  "id": "vileplume",
+  "index": 34,
+  "name": "霸王花",
+  "nameEn": "vileplume",
+  "spriteId": 45,
+  "rarity": "常驻",
+  "cls": "构术",
+  "element": "林",
+  "elementColor": "#74a94b",
+  "types": [
+   "草",
+   "毒"
+  ],
+  "healer": true,
+  "role": "治疗",
+  "stats": {
+   "hp": 152,
+   "atk": 65,
+   "def": 34,
+   "spd": 29
+  },
+  "move": 3,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "睡眠粉",
+   "百万吨吸收",
+   "花之舞"
+  ],
+  "desc": "虽然花瓣越大，就能放出越多的花粉，但这样脑袋会变沉，容易疲倦。",
+  "category": "普通",
+  "region": "关东"
+ },
+ {
+  "id": "suicune",
+  "index": 35,
+  "name": "水君",
+  "nameEn": "suicune",
+  "spriteId": 245,
+  "rarity": "常驻",
+  "cls": "构术",
+  "element": "风",
+  "elementColor": "#63b8a6",
+  "types": [
+   "水"
+  ],
+  "healer": true,
+  "role": "治疗",
+  "stats": {
+   "hp": 184,
+   "atk": 56,
+   "def": 41,
+   "spd": 38
+  },
+  "move": 3,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "顺风",
+   "冰牙",
+   "暴风雪"
+  ],
+  "desc": "Suicune embodies the compassion of a pure spring of water.It runs across the land with gracefulness. This Pokémon hasthe power to purify dirty water.",
+  "category": "二级神",
+  "region": "城都"
+ },
+ {
+  "id": "latias",
+  "index": 36,
+  "name": "拉帝亚斯",
+  "nameEn": "latias",
+  "spriteId": 380,
+  "rarity": "优良",
+  "cls": "构术",
+  "element": "火",
+  "elementColor": "#d96a43",
+  "types": [
+   "龙",
+   "超能力"
+  ],
+  "healer": true,
+  "role": "治疗",
+  "stats": {
+   "hp": 169,
+   "atk": 69,
+   "def": 37,
+   "spd": 44
+  },
+  "move": 3,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "祈求",
+   "协助力量",
+   "幻象术"
+  ],
+  "desc": "Latias is highly intelligent and capable of understandinghuman speech. It is covered with a glass-like down.The Pokémon enfolds its body with its down and refractslight to alter its appearance.",
+  "category": "二级神",
+  "region": "丰缘"
+ },
+ {
+  "id": "rotom",
+  "index": 37,
+  "name": "洛托姆",
+  "nameEn": "rotom",
+  "spriteId": 479,
+  "rarity": "常驻",
+  "cls": "构术",
+  "element": "光",
+  "elementColor": "#e0b64d",
+  "types": [
+   "电",
+   "幽灵"
+  ],
+  "healer": false,
+  "role": "术师",
+  "stats": {
+   "hp": 119,
+   "atk": 58,
+   "def": 32,
+   "spd": 39
+  },
+  "move": 3,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "充电",
+   "厄运临头",
+   "打雷"
+  ],
+  "desc": "会用由离子构成的身体潜入各种各样的机器里。最喜欢恶作剧吓人。",
+  "category": "普通",
+  "region": "神奥"
+ },
+ {
+  "id": "jirachi",
+  "index": 38,
+  "name": "基拉祈",
+  "nameEn": "jirachi",
+  "spriteId": 385,
+  "rarity": "常驻",
+  "cls": "构术",
+  "element": "山",
+  "elementColor": "#b08a55",
+  "types": [
+   "钢",
+   "超能力"
+  ],
+  "healer": true,
+  "role": "治疗",
+  "stats": {
+   "hp": 184,
+   "atk": 60,
+   "def": 37,
+   "spd": 41
+  },
+  "move": 3,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "生命水滴",
+   "幻象术",
+   "珍藏"
+  ],
+  "desc": "传说当它从１０００年的沉睡中醒来时，会实现写在它头部许愿笺上的愿望。",
+  "category": "幻兽",
+  "region": "丰缘"
+ },
+ {
+  "id": "darkrai",
+  "index": 39,
+  "name": "达克莱伊",
+  "nameEn": "darkrai",
+  "spriteId": 491,
+  "rarity": "特出",
+  "cls": "构术",
+  "element": "暗",
+  "elementColor": "#8c6fa8",
+  "types": [
+   "恶"
+  ],
+  "healer": false,
+  "role": "术师",
+  "stats": {
+   "hp": 167,
+   "atk": 86,
+   "def": 40,
+   "spd": 47
+  },
+  "move": 3,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "恶梦",
+   "虚晃一招",
+   "食梦"
+  ],
+  "desc": "On a moonless night, a strange incident occurred in which everyone of a village's inhabitants suffered nightmares. The villagersattested that Darkrai appeared before them in these nightmares.",
+  "category": "幻兽",
+  "region": "神奥"
+ },
+ {
+  "id": "venusaur",
+  "index": 40,
+  "name": "妙蛙花",
+  "nameEn": "venusaur",
+  "spriteId": 3,
+  "rarity": "常驻",
+  "cls": "战略",
+  "element": "林",
+  "elementColor": "#74a94b",
+  "types": [
+   "草",
+   "毒"
+  ],
+  "healer": false,
+  "role": "炮台",
+  "stats": {
+   "hp": 185,
+   "atk": 55,
+   "def": 39,
+   "spd": 31
+  },
+  "move": 2,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "瞬间失忆",
+   "种子爆弹",
+   "阳光烈焰"
+  ],
+  "desc": "花朵散发出的迷人香味能安抚激动的心情，甚至消弭斗争。",
+  "category": "普通",
+  "region": "关东"
+ },
+ {
+  "id": "kyogre",
+  "index": 41,
+  "name": "盖欧卡",
+  "nameEn": "kyogre",
+  "spriteId": 382,
+  "rarity": "特出",
+  "cls": "战略",
+  "element": "风",
+  "elementColor": "#63b8a6",
+  "types": [
+   "水"
+  ],
+  "healer": false,
+  "role": "炮台",
+  "stats": {
+   "hp": 248,
+   "atk": 84,
+   "def": 47,
+   "spd": 32
+  },
+  "move": 2,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "绝对零度",
+   "急冻光线",
+   "喷水"
+  ],
+  "desc": "Kyogre is said to be the personification of the sea itself.Legends tell of its many clashes against Groudon,as each sought to gain the power of nature.",
+  "category": "一级神",
+  "region": "丰缘"
+ },
+ {
+  "id": "groudon",
+  "index": 42,
+  "name": "固拉多",
+  "nameEn": "groudon",
+  "spriteId": 383,
+  "rarity": "特出",
+  "cls": "战略",
+  "element": "山",
+  "elementColor": "#b08a55",
+  "types": [
+   "地面"
+  ],
+  "healer": false,
+  "role": "炮台",
+  "stats": {
+   "hp": 248,
+   "atk": 84,
+   "def": 64,
+   "spd": 32
+  },
+  "move": 2,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "地裂",
+   "地震",
+   "喷火"
+  ],
+  "desc": "Through Primal Reversion and with nature’s full power,it will take back its true form. It can cause magma toerupt and expand the landmass of the world.",
+  "category": "一级神",
+  "region": "丰缘"
+ },
+ {
+  "id": "lugia",
+  "index": 43,
+  "name": "洛奇亚",
+  "nameEn": "lugia",
+  "spriteId": 249,
+  "rarity": "优良",
+  "cls": "战略",
+  "element": "暗",
+  "elementColor": "#8c6fa8",
+  "types": [
+   "超能力",
+   "飞行"
+  ],
+  "healer": false,
+  "role": "炮台",
+  "stats": {
+   "hp": 240,
+   "atk": 55,
+   "def": 57,
+   "spd": 36
+  },
+  "move": 2,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "自我复原",
+   "神通力",
+   "高空攻击"
+  ],
+  "desc": "Lugia’s wings pack devastating power—a light fluttering of itswings can blow apart regular houses. As a result, thisPokémon chooses to live out of sight deep under the sea.",
+  "category": "一级神",
+  "region": "城都"
+ },
+ {
+  "id": "ho_oh",
+  "index": 44,
+  "name": "凤王",
+  "nameEn": "ho-oh",
+  "spriteId": 250,
+  "rarity": "优良",
+  "cls": "战略",
+  "element": "火",
+  "elementColor": "#d96a43",
+  "types": [
+   "火",
+   "飞行"
+  ],
+  "healer": false,
+  "role": "炮台",
+  "stats": {
+   "hp": 240,
+   "atk": 71,
+   "def": 44,
+   "spd": 32
+  },
+  "move": 2,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "冥想",
+   "圣之火",
+   "高空攻击"
+  ],
+  "desc": "Ho-Oh’s feathers glow in seven colors depending on the angleat which they are struck by light. These feathers are said tobring happiness to the bearers. This Pokémon is said to live atthe foot of a rainbow.",
+  "category": "一级神",
+  "region": "城都"
+ },
+ {
+  "id": "dialga",
+  "index": 45,
+  "name": "帝牙卢卡",
+  "nameEn": "dialga",
+  "spriteId": 483,
+  "rarity": "特出",
+  "cls": "战略",
+  "element": "山",
+  "elementColor": "#b08a55",
+  "types": [
+   "钢",
+   "龙"
+  ],
+  "healer": false,
+  "role": "炮台",
+  "stats": {
+   "hp": 248,
+   "atk": 84,
+   "def": 57,
+   "spd": 32
+  },
+  "move": 2,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "龙卷风",
+   "光泽电炮",
+   "时间咆哮"
+  ],
+  "desc": "This Pokémon is revered as a deity in Hisuian legend. The birthof Dialga was what caused the vast river of time to beginflowing in our world.",
+  "category": "一级神",
+  "region": "神奥"
+ },
+ {
+  "id": "palkia",
+  "index": 46,
+  "name": "帕路奇亚",
+  "nameEn": "palkia",
+  "spriteId": 484,
+  "rarity": "特出",
+  "cls": "战略",
+  "element": "风",
+  "elementColor": "#63b8a6",
+  "types": [
+   "水",
+   "龙"
+  ],
+  "healer": false,
+  "role": "炮台",
+  "stats": {
+   "hp": 230,
+   "atk": 84,
+   "def": 51,
+   "spd": 34
+  },
+  "move": 2,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "龙卷风",
+   "波导弹",
+   "水炮"
+  ],
+  "desc": "This Pokémon is feared as a deity in Hisuian legend. The birthof Palkia was what caused the walls of our world to disappear,creating a sky that spans for infinity.",
+  "category": "一级神",
+  "region": "神奥"
+ },
+ {
+  "id": "arceus",
+  "index": 47,
+  "name": "阿尔宙斯",
+  "nameEn": "arceus",
+  "spriteId": 493,
+  "rarity": "特出",
+  "cls": "战略",
+  "element": "林",
+  "elementColor": "#74a94b",
+  "types": [
+   "一般"
+  ],
+  "healer": false,
+  "role": "炮台",
+  "stats": {
+   "hp": 283,
+   "atk": 72,
+   "def": 57,
+   "spd": 38
+  },
+  "move": 2,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "重力",
+   "神通力",
+   "破坏死光"
+  ],
+  "desc": "It is the heavenly fount from which pours the light that shinesacross Hisui. Its luminance guides and protects all Pokémon.Hisuian mythology states that Arceus is the creator of all things.",
+  "category": "幻兽",
+  "region": "神奥"
+ },
+ {
+  "id": "metagross",
+  "index": 48,
+  "name": "巨金怪",
+  "nameEn": "metagross",
+  "spriteId": 376,
+  "rarity": "优良",
+  "cls": "战略",
+  "element": "山",
+  "elementColor": "#b08a55",
+  "types": [
+   "钢",
+   "超能力"
+  ],
+  "healer": false,
+  "role": "炮台",
+  "stats": {
+   "hp": 198,
+   "atk": 73,
+   "def": 57,
+   "spd": 29
+  },
+  "move": 2,
+  "range": 2,
+  "damageType": "构素",
+  "skillNames": [
+   "高速移动",
+   "光泽电炮",
+   "破坏死光"
+  ],
+  "desc": "２只金属怪组合起来的样子。运用堪比超级计算机的头脑打败敌人。",
+  "category": "准神",
+  "region": "丰缘"
+ }
+]

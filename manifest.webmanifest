@@ -1,0 +1,14 @@
+{
+  "name": "灵契·物华新章",
+  "short_name": "灵契物华",
+  "description": "国风青绿时序战棋手游",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1d1a",
+  "theme_color": "#102824",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "./assets/bg/strawberry_bear_icon.png", "sizes": "128x128", "type": "image/png" }
+  ]
+}

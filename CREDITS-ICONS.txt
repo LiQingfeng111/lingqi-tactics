@@ -1,0 +1,8 @@
+Icon & UI credits
+================
+game-icons.net SVG icons (public/assets/icons/*.svg) — CC BY 3.0 by Lorc, Delapouite and contributors.
+  Source: https://github.com/game-icons/icons
+Kenney UI Pack / RPG Expansion (public/assets/kenney/*.png) — CC0 1.0, https://kenney.nl
+  Mirrors: https://github.com/bill2432/kenney-2d-mirror , https://opengameart.org/sites/default/files/UIpack_RPG.zip
+spirit-beasts repository UI/activity icons (public/assets/repo/*.png) — fan project, personal/non-commercial.
+  Source: https://github.com/LiQingfeng111/spirit-beasts
